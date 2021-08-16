@@ -19,12 +19,12 @@ Coarse Location<br>
 _Usage Data_<br>
 Product Interactions<br>
 Advertising Data<br>
-<br>
+
 
 _Diagnostics_<br>
 Crash Data<br>
 
-
+<br>
 
 **Data Types**<br>
 The following are how the information is being used:<br>
