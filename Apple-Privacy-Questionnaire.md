@@ -4,21 +4,26 @@ Q: Do you or your third-party partners collect data from this app? <br>
 A: Yes
 
 <br>
+
 **Data Collection**<br>
 _Contact Info_<br>
 Name<br>
 Email<br>
 Physical Address<br>
 
+
 _Location_<br>
 Coarse Location<br>
+
 
 _Usage Data_<br>
 Product Interactions<br>
 Advertising Data<br>
+<br>
 
 _Diagnostics_<br>
 Crash Data<br>
+
 
 
 **Data Types**<br>
@@ -39,7 +44,7 @@ Data Use: App Functionality<br>
 Linked to User: Yes<br>
 Tracking: No<br>
 <br>
-_Coarse Location <br>
+_Location: Coarse Location_ <br>
 Data Use: App Functionality<br>
 Linked to User: No<br>
 Tracking: No<br>
