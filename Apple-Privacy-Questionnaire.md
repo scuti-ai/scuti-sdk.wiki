@@ -1,59 +1,60 @@
 When submitting to Apple you will need to answer the following questions:
 
-Q: Do you or your third-party partners collect data from this app?
+Q: Do you or your third-party partners collect data from this app? <br>
 A: Yes
 
-**Data Collection**
-_Contact Info_
-Name
-Email
-Physical Address
+<br>
+**Data Collection**<br>
+_Contact Info_<br>
+Name<br>
+Email<br>
+Physical Address<br>
 
-_Location_
-Coarse Location
+_Location_<br>
+Coarse Location<br>
 
-_Usage Data_
-Product Interactions
-Advertising Data
+_Usage Data_<br>
+Product Interactions<br>
+Advertising Data<br>
 
-_Diagnostics_
-Crash Data
+_Diagnostics_<br>
+Crash Data<br>
 
 
-**Data Types**
-The following are how the information is being used:
-
-_Contact Info: Name_ 
-Data Use: App Functionality
-Linked to User: Yes
-Tracking: No
-
-_Contact Info: Email_ 
-Data Use: Third-Party Advertising, Analytics, Product Personalization, App Functionality
-Linked to User: Yes
-Tracking: Yes
-
-_Contact Info: Physical Address_ 
-Data Use: App Functionality
-Linked to User: Yes
-Tracking: No
-
-_Coarse Location 
-Data Use: App Functionality
-Linked to User: No
-Tracking: No
-
-_Usage Data: Product Interactions_ 
-Data Use: Third-Party Advertising, Analytics
-Linked to User: Yes
-Tracking: Yes
-
-_Usage Data: Advertising Data_ 
-Data Use: Third-Party Advertising, Analytics
-Linked to User: Yes
-Tracking: Yes
-
-_Diagnostics: Crash Data_
-Data Use: Analytics
-Linked to User: No
-Tracking: Yes
+**Data Types**<br>
+The following are how the information is being used:<br>
+<br>
+_Contact Info: Name_ <br>
+Data Use: App Functionality<br>
+Linked to User: Yes<br>
+Tracking: No<br>
+<br>
+_Contact Info: Email_ <br>
+Data Use: Third-Party Advertising, Analytics, Product Personalization, App Functionality<br>
+Linked to User: Yes<br>
+Tracking: Yes<br>
+<br>
+_Contact Info: Physical Address_ <br>
+Data Use: App Functionality<br>
+Linked to User: Yes<br>
+Tracking: No<br>
+<br>
+_Coarse Location <br>
+Data Use: App Functionality<br>
+Linked to User: No<br>
+Tracking: No<br>
+<br>
+_Usage Data: Product Interactions_ <br>
+Data Use: Third-Party Advertising, Analytics<br>
+Linked to User: Yes<br>
+Tracking: Yes<br>
+<br>
+_Usage Data: Advertising Data_ <br>
+Data Use: Third-Party Advertising, Analytics<br>
+Linked to User: Yes<br>
+Tracking: Yes<br>
+<br>
+_Diagnostics: Crash Data_<br>
+Data Use: Analytics<br>
+Linked to User: No<br>
+Tracking: Yes<br>
