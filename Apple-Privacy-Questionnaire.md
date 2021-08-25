@@ -35,9 +35,9 @@ Linked to User: Yes<br>
 Tracking: No<br>
 <br>
 _Contact Info: Email_ <br>
-Data Use: Third-Party Advertising, Analytics, Product Personalization, App Functionality<br>
+Data Use: App Functionality<br>
 Linked to User: Yes<br>
-Tracking: Yes<br>
+Tracking: No<br>
 <br>
 _Contact Info: Physical Address_ <br>
 Data Use: App Functionality<br>
@@ -52,14 +52,14 @@ Tracking: No<br>
 _Usage Data: Product Interactions_ <br>
 Data Use: Third-Party Advertising, Analytics<br>
 Linked to User: Yes<br>
-Tracking: Yes<br>
+Tracking: No<br>
 <br>
 _Usage Data: Advertising Data_ <br>
 Data Use: Third-Party Advertising, Analytics<br>
 Linked to User: Yes<br>
-Tracking: Yes<br>
+Tracking: No<br>
 <br>
 _Diagnostics: Crash Data_<br>
 Data Use: Analytics<br>
 Linked to User: No<br>
-Tracking: Yes<br>
+Tracking: No<br>
