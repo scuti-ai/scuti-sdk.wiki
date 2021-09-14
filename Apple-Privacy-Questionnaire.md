@@ -10,7 +10,7 @@ _Contact Info_<br>
 Name<br>
 Email<br>
 Physical Address<br>
-
+Phone<br>
 
 _Location_<br>
 Coarse Location<br>
@@ -40,6 +40,11 @@ Linked to User: Yes<br>
 Tracking: No<br>
 <br>
 _Contact Info: Physical Address_ <br>
+Data Use: App Functionality<br>
+Linked to User: Yes<br>
+Tracking: No<br>
+<br>
+_Contact Info: Phone_ <br>
 Data Use: App Functionality<br>
 Linked to User: Yes<br>
 Tracking: No<br>
