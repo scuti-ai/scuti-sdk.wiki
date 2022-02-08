@@ -1,7 +1,5 @@
 The Unity SDK will be available on Unity's Asset Store as well as this git repository.  
 
-Asset Store Link: (coming soon)
-
 ## Closed Beta
 1. Request Access to the Closed Beta by visiting [scuti.store](https://www.scuti.store/#/register-gamemaker)
 ![image](https://user-images.githubusercontent.com/16213480/75073694-38634680-54b7-11ea-8547-e2bd448b09a9.png)
@@ -31,6 +29,8 @@ Asset Store Link: (coming soon)
 4. Open your game's store scene or prefab. Click the 'Create Scuti' button. This will add the Scuti store to your project. You can then position this prefab wherever you need in the scene or menu. 
 5. The last step is setting up the currency exchange which can either be done by the client or on the server. We recommend the server integration to prevent hacking. 
 
+## Updating the SDK
+Unity does not give the option to automatically update from GitHub. Instead they say you must either re-add the SDK to the project (simply remove the SDK and then add it back from within the package manager). Or you can manually update the version number in the manifest.json. 
 
 ## Server-Side Currency Award Integration
 
@@ -56,3 +56,4 @@ Add a listener for any Scutis exchanged. Ensure you only add this once. It is be
 ## Testing
 
 Once you have followed the steps above you can test by running your application and navigating to the Scuti button in your UI. Click the button and the Scuti Store should take over the screen. 
+
