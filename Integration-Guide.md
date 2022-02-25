@@ -1,13 +1,11 @@
-The Unity SDK will be available on Unity's Asset Store as well as this git repository.  
-
 ## Closed Beta
-1. Request Access to the Closed Beta by visiting [scuti.store](https://www.scuti.store/#/register-gamemaker)
+1. Request Access to Scuti by visiting [scuti.store](https://www.scuti.store/#/register-gamemaker)
 ![image](https://user-images.githubusercontent.com/16213480/75073694-38634680-54b7-11ea-8547-e2bd448b09a9.png)
 2. You will receive an e-mail once you have been granted access to the beta.
 
 
 ## Create Scuti Account
-1. The e-mail inviting you to the closed beta will have a link to our dashboard. Click that link to create your account. 
+1. The email invite will have a link to our dashboard. Click that link to create your account. 
 2. Enter in your email/password:
 <img width="1440" alt="Register0 (1)" src="https://user-images.githubusercontent.com/16213480/75073802-7b251e80-54b7-11ea-8341-c9d1be70fda4.png">
 
