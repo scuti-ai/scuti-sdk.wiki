@@ -1,4 +1,4 @@
-## Closed Beta
+## Request Access
 1. Request Access to Scuti by visiting [scuti.store](https://www.scuti.store/#/register-gamemaker)
 ![image](https://user-images.githubusercontent.com/16213480/75073694-38634680-54b7-11ea-8547-e2bd448b09a9.png)
 2. You will receive an e-mail once you have been granted access to the beta.
